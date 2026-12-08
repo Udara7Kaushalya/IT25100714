@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**IT25100714/IT25100714** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm IT25100714 👋
 
-Here are some ideas to get you started:
+🎓 Information Technology Undergraduate at SLIIT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an IT undergraduate passionate about building
+technical skills across software engineering,
+computer networking, cloud computing and DevOps.
+
+### 🚀 Areas of Interest
+- Computer Networking
+- Cloud Computing
+- DevOps & Site Reliability Engineering
+- Software Engineering
+- Infrastructure Automation
+
+### 💻 Technologies I'm Learning
+- Programming: Java, Python
+- Networking: Cisco, CCNA
+- Database: MySQL, SQL
+- Tools: Git, GitHub, Linux
+- Cloud & DevOps: AWS, Docker, Terraform
+
+### 🎯 Current Goals
+- Build practical software engineering projects
+- Improve networking and Linux skills
+- Learn cloud infrastructure and automation
+- Develop real-world DevOps projects
+
+### 📫 Connect With Me
+- GitHub: https://github.com/IT25100714
